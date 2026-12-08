@@ -1,0 +1,37 @@
+DULCE GESTION - SISTEMA DE PASTELERIA
+======================================
+
+REQUISITOS: Python 3.10+ e internet para cargar Bootstrap desde CDN.
+
+WINDOWS (PowerShell) - abrir terminal dentro de esta carpeta:
+1. py -m venv .venv
+2. .venv\Scripts\Activate.ps1
+   Si falla, usa CMD y ejecuta: .venv\Scripts\activate.bat
+3. pip install -r requirements.txt
+4. python run.py
+5. Abrir http://127.0.0.1:5000
+
+USUARIOS DE DEMOSTRACION:
+Administrador: admin / Admin123*
+Vendedor: vendedor / Vendedor123*
+
+CAMBIA LAS CONTRASEÑAS ANTES DE PUBLICAR.
+
+10 TABLAS:
+roles, usuarios, categorias, productos, clientes, ventas,
+detalle_ventas, pedidos, detalle_pedidos, pagos.
+
+FUNCIONES:
+Login con roles, dashboard, CRUD de usuarios/categorias/productos/clientes,
+registro de ventas con descuento de stock, pedidos, estados, pagos/anticipos,
+saldo pendiente y reporte de ventas/productos.
+
+NOTAS:
+- SQLite se crea automaticamente en instance/ al ejecutar por primera vez.
+- Las ventas de esta version registran un producto por venta; la tabla detalle_ventas
+  permite extender la operacion a multiples productos.
+- Bootstrap se carga por CDN, por lo que la interfaz necesita internet.
+- Para Render, el almacenamiento local puede ser efimero. Usa disco persistente
+  o PostgreSQL para conservar datos. Configura SECRET_KEY y DATABASE_URL.
+- Proyecto base académico: prueba las operaciones y completa las mejoras que
+  tu docente solicite antes de entregar.

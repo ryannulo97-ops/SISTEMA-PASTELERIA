@@ -1,0 +1,32 @@
+{% extends "base.html" %}{% block title %}Acceso | Pasteleria Los Angeles{%
+endblock %}{% block content %}
+<div class="login">
+  <div class="brand">
+    <div class="cake">🍰</div>
+    <h1>Pasteleria Los Angeles</h1>
+    <p>Organiza tu pastelería, endulza cada día.</p>
+  </div>
+  <div class="loginbox">
+    <span class="eyebrow">SISTEMA ADMINISTRATIVO</span>
+    <h2>Bienvenido</h2>
+    <p class="text-muted">Ingresa tus credenciales.</p>
+    <form method="post">
+      <input type="hidden" name="csrf_token" value="{{csrf_token()}}" /><label
+        class="form-label"
+        >Usuario</label
+      ><input class="form-control mb-3" name="username" required /><label
+        class="form-label"
+        >Contraseña</label
+      ><input
+        class="form-control mb-4"
+        type="password"
+        name="password"
+        required
+      /><button class="btn btn-primary w-100">Iniciar sesión</button>
+    </form>
+    <small class="text-muted d-block mt-3"
+      >Acceso para personal autorizado.</small
+    >
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,128 @@
+:root{
+    --cream: #FFFFFF;
+    --brown: #153E75;
+    --pink:#10478e;
+}
+body{
+    background:#f8f6f2;
+    color:#153E75;
+    font-family:system-ui,sans-serif
+}
+.topbar,.sidebar{
+    background:var(--brown)
+}
+.sidebar{
+    min-height:calc(100vh - 56px)
+}
+.sidebar a{
+    display:block;
+    color:#f0e7e2;
+    text-decoration:none;
+    padding:.75rem;
+    border-radius:8px
+}
+.sidebar a:hover{
+    background:#2878C8
+}
+.title{
+    color:var(--brown);
+    font-weight:750
+}
+.eyebrow{
+    font-size:.7rem;
+    letter-spacing:.13em;
+    color:var(--pink);
+    font-weight:800
+}
+.stat,.panel{
+    background:white;
+    border:1px solid #eee7df;
+    border-radius:14px;
+    padding:1.2rem;
+    box-shadow:0 4px 18px #49352e0a
+}
+.stat small{
+    color:#2878C8;
+}
+.number{
+    font-size:1.7rem;
+    font-weight:750;
+    color:var(--brown)
+}
+.panel h5{
+    color:var(--brown);
+    font-weight:700
+}
+.btn-primary{
+    background:var(--pink);
+    border-color:var(--pink)
+}
+.btn-primary:hover{
+    background:#2878C8;
+    border-color:#2878C8
+}
+.formpanel{
+    max-width:760px
+}
+.form-control,.form-select{
+    padding:.65rem;
+    border-color:#2878C8
+}
+.login{
+    min-height:100vh;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    background:white
+}
+.brand{
+    background:var(--brown);
+    color:white;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:2rem
+}
+.brand h1{
+    font-weight:800;
+    letter-spacing:.1em;
+    margin-top:1rem
+}
+.brand p{
+    color:#e5d8d1
+}
+.cake{
+    background:#2878C8;
+    border-radius:50%;
+    width:145px;
+    height:145px;
+    display:grid;
+    place-items:center;
+    font-size:5rem
+}
+.loginbox{
+    width:min(420px,85%);
+    align-self:center;
+    justify-self:center
+}
+.loginbox h2{
+    color:var(--brown);
+    font-weight:750
+}
+@media(max-width:900px){
+    .login{
+        grid-template-columns:1fr
+    }
+    .brand{
+        padding:2rem
+    }
+    .cake{
+        width:90px;
+        height:90px;
+        font-size:3rem
+    }
+    .sidebar{
+        min-height:auto
+    }
+}
